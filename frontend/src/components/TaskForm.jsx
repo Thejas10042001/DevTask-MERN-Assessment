@@ -11,7 +11,7 @@ export default function TaskForm({ initialTask, onSave, onCancel, saving }) {
       description: initialTask.description || "",
       priority: initialTask.priority || "Medium",
       status: initialTask.status || "To Do",
-      dueDate: initialTask.dueDate ? new Date(initialTask.dueDate).toISOString().slice(0, 10) : ""
+      dueDate: initialTask.dueDate ? String(initialTask.dueDate).slice(0, 10) : ""
     } : empty);
   }, [initialTask]);
 
