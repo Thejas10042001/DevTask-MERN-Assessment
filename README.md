@@ -131,7 +131,7 @@ The API validates task input before persistence and uses centralized error handl
 
 ## Code0 development notes
 
-The assessment asks for a genuine account of how Code0 was used. Complete this section after using the Code0 VS Code extension. Record 3–5 real tasks, the prompts/actions performed, what Code0 suggested, what you independently inspected or tested, and the outcome. Do not claim usage or verification that did not happen.
+The assessment asks for a genuine account of how Code0 was used. Use the [Code0 activity guide](docs/CODE0_ACTIVITY_GUIDE.md) to run 3–5 focused activities, then record the prompts/actions performed, what Code0 suggested, what you independently inspected or tested, and the outcome. Do not claim usage or verification that did not happen.
 
 Suggested activity log:
 
