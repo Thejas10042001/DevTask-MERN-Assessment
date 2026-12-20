@@ -103,7 +103,7 @@ cd backend
 npm test
 ```
 
-Run the tests locally before treating the application as verified. Database integration and browser end-to-end tests should also be performed in the target environment.
+Verification note: the nine backend validation unit tests pass with Node's built-in test runner. These tests exercise the validation helper; they do not verify MongoDB connectivity, the running HTTP API, or browser end-to-end behavior. Run the full application locally before treating it as fully verified.
 
 ## API overview
 
